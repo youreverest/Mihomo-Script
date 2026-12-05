@@ -276,14 +276,16 @@ function main(params) {
     `DOMAIN-KEYWORD,telegram,${mainGroup}`,
     `DOMAIN-KEYWORD,openai,${mainGroup}`,
     `DOMAIN-SUFFIX,qzz.io,${mainGroup}`,
+    `DOMAIN-KEYWORD,tiktok,${mainGroup}`,
+    `DOMAIN-SUFFIX,xn--9kqv4zdq7a.com,${mainGroup}`,
     "DOMAIN-KEYWORD,gaijin,DIRECT",
     "DOMAIN-SUFFIX,gaijin.net,DIRECT",
 
     // 国内 IP 直连
     "GEOIP,CN,DIRECT",
     "GEOSITE,CN,DIRECT",
-    `DOMAIN-SUFFIX,cn,${mainGroup}`,
-    "DOMAIN-KEYWORD,com.cn,DIRECT",
+    `DOMAIN-SUFFIX,cn,DIRECT`,
+    "DOMAIN-SUFFIX,com.cn,DIRECT",
     "DOMAIN-SUFFIX,qq.com,DIRECT",
     "DOMAIN-KEYWORD,tencent,DIRECT",
     "DOMAIN-KEYWORD,ali,DIRECT",
