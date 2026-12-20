@@ -48,7 +48,7 @@ Elite至尊版脚本支持**根据地区进行代理**的方案，舍弃了冗�
 ⭐️⭐️⭐️⭐️⭐️ 推荐使用，正常更新
 
 至尊版:
-https://raw.githubusercontent.com/youreverest/Mihomo-Script/refs/heads/main/Script-EliteL.txt
+https://raw.githubusercontent.com/youreverest/Mihomo-Script/refs/heads/main/Script-Elite.txt
 
 <!--至尊自动选择版本:
 https://raw.githubusercontent.com/youreverest/Mihomo-Script/refs/heads/main/Script-EliteU.txt至尊版:https://raw.githubusercontent.com/youreverest/Mihomo-Script/refs/heads/main/Script-EliteL.txt至尊故障转移版本:https://raw.githubusercontent.com/youreverest/Mihomo-Script/refs/heads/main/Script-EliteF.txt -->
