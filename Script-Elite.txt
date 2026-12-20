@@ -1,6 +1,6 @@
 /*
 Repository Link: https://github.com/youreverest/Mihomo-Script
-Subscription Link: https://raw.githubusercontent.com/youreverest/Mihomo-Script/refs/heads/main/Script-EliteL.txt
+Subscription Link: https://raw.githubusercontent.com/youreverest/Mihomo-Script/refs/heads/main/Script-Elite.txt
 Open Source Protocol: AGPL v3.0
 */
 function main(params) {
@@ -237,8 +237,13 @@ function main(params) {
     "DOMAIN-SUFFIX,cnzz.com,REJECT",
     "DOMAIN-SUFFIX,union.baidu.com,REJECT",
     "DOMAIN-SUFFIX,e.kuaishou.com,REJECT",
+    
+    // 屏蔽运营商上报
     "DOMAIN-SUFFIX,dm.wo.com.cn,REJECT",
-
+    "DOMAIN-SUFFIX,fxltsbl.com,REJECT",
+    "DOMAIN-SUFFIX,vnet.cn,REJECT",
+    "DOMAIN-SUFFIX,tydevice.com",
+    
     // 苹果国内直连
     "DOMAIN-SUFFIX,apple.com.cn,DIRECT",
     "DOMAIN-KEYWORD,cn.apple.com,DIRECT",
