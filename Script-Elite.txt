@@ -242,7 +242,7 @@ function main(params) {
     "DOMAIN-SUFFIX,dm.wo.com.cn,REJECT",
     "DOMAIN-SUFFIX,fxltsbl.com,REJECT",
     "DOMAIN-SUFFIX,vnet.cn,REJECT",
-    "DOMAIN-SUFFIX,tydevice.com",
+    "DOMAIN-SUFFIX,tydevice.com,REJECT",
     
     // 苹果国内直连
     "DOMAIN-SUFFIX,apple.com.cn,DIRECT",
